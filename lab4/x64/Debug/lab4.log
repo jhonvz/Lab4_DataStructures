@@ -1,0 +1,14 @@
+﻿  Estructura.cpp
+  Huffman.cpp
+  lab4.cpp
+  Lz78.cpp
+C:\Users\velas\Desktop\proyectos\lab4\lab4\Lz78.cpp(30,23): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+C:\Users\velas\Desktop\proyectos\lab4\lab4\Lz78.cpp(63,23): warning C4267: 'inicializando': conversión de 'size_t' a 'int'; posible pérdida de datos
+  sdes.cpp
+C:\Users\velas\Desktop\proyectos\lab4\lab4\sdes.cpp(21,46): warning C4267: '=': conversión de 'size_t' a '_Ty'; posible pérdida de datos
+C:\Users\velas\Desktop\proyectos\lab4\lab4\sdes.cpp(21,46): warning C4267:         with
+C:\Users\velas\Desktop\proyectos\lab4\lab4\sdes.cpp(21,46): warning C4267:         [
+C:\Users\velas\Desktop\proyectos\lab4\lab4\sdes.cpp(21,46): warning C4267:             _Ty=int
+C:\Users\velas\Desktop\proyectos\lab4\lab4\sdes.cpp(21,46): warning C4267:         ]
+  Generando código...
+  lab4.vcxproj -> C:\Users\velas\Desktop\proyectos\lab4\x64\Debug\lab4.exe
